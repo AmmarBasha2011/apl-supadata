@@ -1,0 +1,20 @@
+{
+  "name": "supadata",
+  "package": "supadata",
+  "version": "1.0.0",
+  "title": "مكتبة supadata للغة APL",
+  "description": "مكتبة supadata للغة APL. كلمات عربية للغة APL تلف حزمة supadata.",
+  "entry": "supadata_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "supadata"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "supadata"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-supadata"
+}
